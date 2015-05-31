@@ -10,4 +10,4 @@ The main requests of the ISP maintainers are:
 
 We are open to any collaboration. Welcome to your new ShineISP Software!
 
-For further information please visit: http://www.shineisp.com
+For further information please visit: http://blog.shineisp.com
